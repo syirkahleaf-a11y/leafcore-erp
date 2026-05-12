@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LeafCore ERP</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      display:flex;
+      background:#0f172a;
+      color:white;
+      height:100vh;
+    }
+
+    .sidebar{
+      width:250px;
+      background:#111827;
+      padding:20px;
+    }
+
+    .logo{
+      font-size:24px;
+      font-weight:bold;
+      margin-bottom:30px;
+      color:#22c55e;
+    }
+
+    .menu{
+      display:flex;
+      flex-direction:column;
+      gap:15px;
+    }
+
+    .menu button{
+      background:#1f2937;
+      border:none;
+      color:white;
+      padding:15px;
+      border-radius:10px;
+      text-align:left;
+      cursor:pointer;
+      font-size:16px;
+    }
+
+    .menu button:hover{
+      background:#22c55e;
+    }
+
+    .main{
+      flex:1;
+      padding:30px;
+    }
+
+    .header{
+      font-size:30px;
+      font-weight:bold;
+      margin-bottom:30px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:#1e293b;
+      padding:25px;
+      border-radius:15px;
+    }
+
+    .card h3{
+      margin-bottom:10px;
+      color:#94a3b8;
+    }
+
+    .card p{
+      font-size:28px;
+      font-weight:bold;
+      color:#22c55e;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="sidebar">
+    <div class="logo">
+      LeafCore ERP
+    </div>
+
+    <div class="menu">
+      <button>Pembelian</button>
+      <button>Gudang</button>
+      <button>Handling</button>
+      <button>Finance</button>
+      <button>Shipping</button>
+      <button>Laporan</button>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="header">
+      Dashboard ERP Tembakau
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Total Stock</h3>
+        <p>25.000 KG</p>
+      </div>
+
+      <div class="card">
+        <h3>Pembelian Hari Ini</h3>
+        <p>5.200 KG</p>
+      </div>
+
+      <div class="card">
+        <h3>Handling Process</h3>
+        <p>3 Batch</p>
+      </div>
+
+      <div class="card">
+        <h3>Kas Operasional</h3>
+        <p>Rp 85 JT</p>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
